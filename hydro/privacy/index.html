@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Hydro privacy</title>
+<style>
+@font-face { font-family: Geist; src: url(../fonts/geist.ttf); font-weight: 100 900; font-display: swap; }
+:root { --bg: #f4f4f1; --ink: #161616; --mute: #5d5d5a; --line: rgba(0,0,0,.12); --link: #161616; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #131313; --ink: #ececea; --mute: #a2a29e; --line: rgba(255,255,255,.16); --link: #ececea; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: Geist, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+main { max-width: 38rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+h1 { font-size: 2rem; font-weight: 500; letter-spacing: -.03em; margin: 0 0 .25rem; line-height: 1.2; }
+h2 { font-size: 1.15rem; font-weight: 600; letter-spacing: -.01em; margin: 2.2rem 0 .4rem; line-height: 1.3; }
+p { margin: .5rem 0; }
+ul { margin: .5rem 0; padding-left: 1.25rem; }
+li { margin: .3rem 0; }
+.updated { color: var(--mute); margin: 0 0 1.5rem; }
+a { color: var(--link); text-underline-offset: .15em; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; border-radius: 2px; }
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--mute); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>Hydro privacy</h1>
+<p class="updated">Last updated December 8, 2026</p>
+
+<p>Hydro is a launcher for Android. This page says what it does with your information. The short version: almost everything stays on your phone.</p>
+
+<h2>1. Who we are</h2>
+<p>Hydro is made by evdia studio. Questions about this page or your privacy: <a href="mailto:evdiastudio@gmail.com">evdiastudio@gmail.com</a>.</p>
+
+<h2>2. What stays on your phone</h2>
+<p>Your apps, Favorites, Folders, Hidden apps, Briefing items, Widgets, settings, Wallpaper and recent searches are kept on your phone. Hydro has no account and no server. Hydro itself sends none of this anywhere; the only other copy is Android's own backup (section 6).</p>
+<p>If you send feedback, it reaches us as an ordinary email from your email app: your address, what you write, and Hydro's version, the phone model and the Android version. We use it only to reply and to improve Hydro.</p>
+
+<h2>3. What Hydro reads and why</h2>
+<p>Each of these only after you allow it, each read on the phone and never sent:</p>
+<ul>
+<li><strong>Calendar:</strong> Up next shows your next event.</li>
+<li><strong>Contacts:</strong> Search finds people.</li>
+<li><strong>Notifications:</strong> dots and counts on Favorites, and what's playing.</li>
+</ul>
+<p>You can take any of these back in the phone's settings.</p>
+
+<h2>4. Weather and location</h2>
+<p>With Weather on, Hydro asks MET Norway (the Norwegian Meteorological Institute) for the forecast of one place. You choose which: your phone's approximate location (about 3 km), or a city you pick. With a city, Hydro doesn't read your location at all. MET Norway gets that place's coordinates and, as with any web request, your phone's IP address, plus Hydro's name and version; nothing else about you. Turn Weather off to stop it.</p>
+<p>MET Norway's own terms are at <a href="https://api.met.no/doc/TermsOfService">api.met.no</a>.</p>
+
+<h2>5. Crash reports</h2>
+<p>Release builds of Hydro send crash reports to Firebase Crashlytics (Google). They are on by default, and you can turn them off in Settings &rarr; General &rarr; Send crash reports. A report doesn't identify you.</p>
+<ul>
+<li><strong>What's sent:</strong> what went wrong in Hydro's code (the crash trace), Hydro's version, the phone model and Android version, when it happened, and a random ID for the install so one crash isn't counted twice.</li>
+<li><strong>Never sent:</strong> your apps, Favorites or Folders; contacts, calendar or notifications; your location, Wallpaper or photos.</li>
+</ul>
+<p>Reports are kept for 90 days. Google's own privacy policy is at <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
+
+<h2>6. Backup</h2>
+<p>Android's own backup may copy some of Hydro's data to your Google account, encrypted, and carry it to a new phone. You control backup in the phone's settings.</p>
+<ul>
+<li><strong>Backed up:</strong> your settings, Home layout, Favorites, Folders, Hidden apps, Briefing items, Widgets and your Wallpaper.</li>
+<li><strong>Left out (stays on this phone):</strong> recent searches, the saved forecast, the Greeting's day-to-day state and the icon cache.</li>
+</ul>
+
+<h2>7. Children and changes</h2>
+<p>Hydro isn't directed at children. If this page changes, the date at the top changes with it.</p>
+
+<footer>Hydro, by evdia studio</footer>
+</main>
+</body>
+</html>
